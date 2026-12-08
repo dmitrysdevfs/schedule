@@ -4,6 +4,19 @@ A high-fidelity booking component for a real estate CRM landing page, implemente
 
 **Live demo:** https://schedule-xd8p.onrender.com
 
+## Production
+
+This component passed the Emdula selection process and is now live on the
+production landing page at [emdula.com](https://emdula.com), handling real
+consultation bookings.
+
+In production, the MSW mock layer is replaced by a **Cloudflare Worker**
+that fetches available slots from and creates meetings in **Google Calendar**.
+
+> This repository contains the original test-assignment version with the
+> mocked API. The production Worker is part of the Emdula codebase and is
+> not published here.
+
 ---
 
 ## Tech Stack
@@ -105,4 +118,5 @@ This workflow demonstrates how agent collaboration + automated review can accele
 
 ## Notes
 
-Created as a test assignment for Emdula. Provided for evaluation purposes only.
+Originally created as a test assignment for Emdula; the production version
+is in active use on emdula.com.
