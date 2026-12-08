@@ -2,6 +2,8 @@
 
 A high-fidelity booking component for a real estate CRM landing page, implemented from a Figma design. Allows clients to select a consultation date and time slot, fill in contact details, and receive a booking confirmation.
 
+<img width="464" height="492" alt="Booking flow demo" src="https://github.com/user-attachments/assets/5f499228-8409-4907-9706-99962d8bf6d8" />
+
 **Live demo:** https://schedule-xd8p.onrender.com
 
 ## Production
